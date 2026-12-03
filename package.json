@@ -4,7 +4,7 @@
   "description": "Full-Stack E-Commerce Application - Part 1: Product Listing Website with Relational SQL Database",
   "main": "backend/server.js",
   "scripts": {
-    "start": "node backend/server.js",
+    "start": "node backend/server.js", 
     "dev": "node backend/server.js",
     "db:init": "node database/setup.js --force",
     "test:api": "node test/api.test.js"
