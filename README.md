@@ -10,7 +10,7 @@ A production-grade, modular, full-stack e-commerce application built for **Part 
 - [3. Technology Stack](#3-technology-stack)
 - [4. Relational Database Design](#4-relational-database-design)
 - [5. API Endpoints Documentation](#5-api-endpoints-documentation)
-- [6. Application Screenshots](#6-application-screenshots)
+- [6. Application Screenshots](#6-application-screenshots) 
 - [7. Project Directory Structure](#7-project-directory-structure)
 - [8. Prerequisites & Environment Setup](#8-prerequisites--environment-setup)
 - [9. Installation & Running Instructions](#9-installation--running-instructions)
