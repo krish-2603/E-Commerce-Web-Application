@@ -5,4 +5,4 @@ echo ========================================================
 echo   Starting AuraTech E-Commerce Application Server...
 echo ========================================================
 node backend/server.js
-pause
+pause 
