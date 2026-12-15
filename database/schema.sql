@@ -45,7 +45,7 @@ CREATE TABLE IF NOT EXISTS products (
 CREATE TABLE IF NOT EXISTS product_specifications (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     product_id INTEGER NOT NULL,
-    spec_name TEXT NOT NULL,
+    spec_name TEXT NOT NULL, 
     spec_value TEXT NOT NULL,
     created_at DATETIME DEFAULT CURRENT_TIMESTAMP,
     FOREIGN KEY (product_id) REFERENCES products(id) ON DELETE CASCADE ON UPDATE CASCADE
@@ -55,7 +55,7 @@ CREATE TABLE IF NOT EXISTS product_specifications (
 -- Indexes for Performance & Scalability
 -- --------------------------------------------------------------------
 CREATE INDEX IF NOT EXISTS idx_products_category_id ON products(category_id);
-CREATE INDEX IF NOT EXISTS idx_products_price ON products(price);
+CREATE INDEX IF NOT EXISTS idx_products_price ON products(price); 
 CREATE INDEX IF NOT EXISTS idx_products_rating ON products(rating);
 CREATE INDEX IF NOT EXISTS idx_products_name ON products(name COLLATE NOCASE);
 CREATE INDEX IF NOT EXISTS idx_specs_product_id ON product_specifications(product_id);
