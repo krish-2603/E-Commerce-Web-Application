@@ -3,7 +3,7 @@
  * Tests all endpoints, query validations, status codes, and relational data.
  */
 
-const http = require('http');
+const http = require('http'); 
 const app = require('../backend/server');
 
 const TEST_PORT = 5001;
