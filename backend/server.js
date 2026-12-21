@@ -9,7 +9,7 @@ const express = require('express');
 const cors = require('cors');
 const { initDatabase, getDatabase } = require('../database/db');
 const productRoutes = require('./routes/productRoutes');
-const categoryRoutes = require('./routes/categoryRoutes');
+const categoryRoutes = require('./routes/categoryRoutes'); 
 const { errorHandler, notFoundHandler } = require('./middleware/errorHandler');
 
 const app = express();
