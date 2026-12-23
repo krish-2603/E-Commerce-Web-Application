@@ -15,7 +15,7 @@ if (Test-Path $testPng) { Remove-Item $testPng -Force }
 
 Write-Host "[1/4] Starting backend server on port 5000..."
 $serverProcess = Start-Process -FilePath "C:\Users\krish\AppData\Local\nvm\v22.14.0\node.exe" `
-    -ArgumentList (Join-Path $projectRoot "backend\server.js") `
+    -ArgumentList (Join-Path $projectRoot "backend\server.js") ` 
     -WorkingDirectory $projectRoot `
     -PassThru
 
